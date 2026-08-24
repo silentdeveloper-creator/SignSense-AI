@@ -32,7 +32,7 @@ Instead of making users interpret complex signs themselves, SignSense AI convert
 
 To make confusing visual information easier to understand by transforming **images into simple, useful explanations using AI**.
 
-Website/Webpage link : 
+
 
 
 
