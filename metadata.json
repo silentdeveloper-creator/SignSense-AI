@@ -1,0 +1,6 @@
+{
+  "name": "SignSense AI",
+  "description": "AI-powered sign and public notice translator and explainer for confusing road signs, parking restrictions, transit maps, and public notices in English, Hindi, and Hinglish.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
